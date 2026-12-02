@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gold Brother's Bot — Quantitative XAU/USD Research & Execution</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --card: #131a26;
+      --border: #1f2a3d;
+      --text: #e6edf7;
+      --muted: #93a4bd;
+      --gold: #f5b942;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 56px 24px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 32px;
+      margin-bottom: 36px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--gold);
+      background: rgba(245, 185, 66, 0.12);
+      border: 1px solid rgba(245, 185, 66, 0.3);
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 720px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+      margin-bottom: 36px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+    }
+    .card h2 {
+      font-size: 1.05rem;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+    .card p {
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+    .section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 26px;
+      margin-bottom: 24px;
+    }
+    .section h3 {
+      font-size: 1.15rem;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+    ul {
+      padding-left: 20px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    li { margin-bottom: 8px; }
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">PRIVATE ALGORITHMIC TRADING &amp; MARKET RESEARCH</div>
+      <h1>Gold Brother's Bot</h1>
+      <p class="subtitle">
+        A personal quantitative research and automated execution client designed for Spot Gold (XAU/USD)
+        market analysis, strict risk management, and low-latency cTrader Open API integration.
+      </p>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Real-Time Market Feed</h2>
+        <p>
+          Streams live XAU/USD Bid/Ask ticks and spread metrics via cTrader Open API Protobuf TCP/SSL
+          to monitor liquidity and execution quality.
+        </p>
+      </div>
+      <div class="card">
+        <h2>Dual-Regime ML Engine</h2>
+        <p>
+          Evaluates completed 15m and 1h OHLCV candles using zero-lookahead LightGBM models
+          across standard and low-volatility regimes.
+        </p>
+      </div>
+      <div class="card">
+        <h2>Macro &amp; Risk Sentinel</h2>
+        <p>
+          Automatically pauses new entries around high-impact USD macro releases and enforces
+          ATR-based stop-loss, trailing take-profit, and daily drawdown limits.
+        </p>
+      </div>
+    </div>
+
+    <section class="section">
+      <h3>cTrader Open API Usage Scope</h3>
+      <ul>
+        <li><strong>Usage Type:</strong> Strictly private/personal algorithmic trading on the developer's own cTrader demo and live accounts.</li>
+        <li><strong>Account &amp; Balance Monitoring:</strong> Reads account equity, margin, and open position state to enforce position sizing and risk guardrails.</li>
+        <li><strong>Order Execution:</strong> Places and manages risk-defined XAU/USD orders with automated stop-loss and trailing profit protection.</li>
+        <li><strong>Data Privacy:</strong> No third-party user data is collected, stored, or shared. All OAuth credentials remain local to the developer environment.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Gold Brother's Bot (eastwook80). Private Research Project.</span>
+      <span>Repository: <a href="https://github.com/eastwook80/eastwook80.github.io" target="_blank" rel="noopener">github.com/eastwook80</a></span>
+    </footer>
+  </div>
+</body>
+</html>
